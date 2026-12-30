@@ -1,0 +1,11 @@
+[package]
+name = "raylib"
+version = "6.5.0-dev"
+language = "0.1.0"
+
+# Build raylib separately (for example, with its src/Makefile) or install it
+# system-wide. cppm supplies the headers and links the resulting library.
+[build]
+include = ["src"]
+libdir = ["src"]
+libraries = ["raylib"]
